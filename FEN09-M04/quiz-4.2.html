@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>FEN09 | Quiz 4.2</title>
+<style>
+:root{color-scheme:light;--navy:#192d53;--gold:#c6b68c;--bg:#f1f3f8;--line:#d7dee9;--green:#eaf5ee;--red:#fdecec;--ink:#000}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);font:16px/1.5 Arial,"Be Vietnam Pro",sans-serif;color:var(--ink)}button,input{font:inherit}button{cursor:pointer}button:disabled{cursor:default}button:focus-visible,input:focus-visible{outline:3px solid #947b43;outline-offset:3px}
+main{max-width:960px;margin:auto;padding:22px 18px 28px}.shell{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:0 6px 22px #192d530c}
+header{background:var(--navy);color:white;padding:26px 30px 22px;border-bottom:4px solid var(--gold)}.course{font-size:12px;letter-spacing:1px;color:#e1d4b1;font-weight:700}h1{font-size:clamp(21px,3vw,29px);line-height:1.3;margin:6px 0 3px}header .en{color:#fff;font-size:16px}.body{padding:26px 30px}.progressrow{display:flex;justify-content:space-between;gap:10px;color:var(--navy);font-weight:700;font-size:14px}.track{background:#e3e8f0;height:6px;border-radius:10px;overflow:hidden;margin:8px 0 24px}.fill{height:100%;background:var(--navy);transition:width .18s}.en{display:block;font-style:italic;font-weight:400;margin-top:3px}h2{font-size:21px;line-height:1.45;margin:0 0 16px}.type{font-size:13px;color:#53617b;margin-bottom:7px}.scenario{background:var(--bg);padding:13px;text-align:center;font-size:25px;font-weight:bold;border-radius:6px;margin:12px 0 18px}.options{display:grid;gap:10px}.option{display:flex;align-items:flex-start;gap:12px;border:1px solid var(--line);border-radius:7px;padding:12px 14px;background:#fff;color:#000;cursor:pointer;transition:background .12s;border-width:2px}.option *{color:#000!important;opacity:1!important}.option:hover:not(.locked){border-color:#8b9ab5}.option.selected{border-color:var(--navy);background:#eef2fa}.option.correct{border-color:#39805b;background:var(--green)}.option.wrong{border-color:#b74747;background:var(--red)}.option.locked{cursor:default}.option input{accent-color:var(--navy);margin:5px 0 0;width:17px;height:17px;flex-shrink:0}.letter{font-weight:700;margin-top:1px;min-width:18px}.opttext{flex:1;min-width:0;overflow-wrap:anywhere}.opttext .en{font-size:15px}.status{align-self:center;font-weight:700;font-size:17px}.actions{display:flex;justify-content:flex-end;gap:10px;flex-wrap:wrap;margin-top:20px}.btn{background:var(--navy);color:white;border:1px solid var(--navy);padding:11px 20px;border-radius:6px;font-weight:700;text-align:center;line-height:1.3}.btn .en{font-weight:400;font-size:13px}.btn:disabled{opacity:.45}.btn.secondary{background:white;color:var(--navy)}.feedback{padding:15px 17px;border-radius:7px;margin-top:18px;background:var(--green);border-left:4px solid #39805b}.feedback.error{background:var(--red);border-color:#b74747}.feedback p{margin:8px 0 0}.feedback .en{font-size:15px}.result{text-align:center}.circle{width:132px;height:132px;border-radius:50%;display:grid;place-items:center;margin:15px auto;background:conic-gradient(var(--navy) calc(var(--p)*1%),#e3e8f0 0)}.circlein{width:112px;height:112px;border-radius:50%;background:white;display:grid;place-content:center;font-size:30px;color:var(--navy);font-weight:700}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:20px 0}.stat{background:var(--bg);padding:14px 8px;border-radius:7px}.stat strong{font-size:25px;display:block;color:var(--navy)}.stat .en{font-size:13px}.review{border:1px solid var(--line);border-radius:7px;margin:14px 0;padding:15px}.review h3{font-size:16px;margin:5px 0 10px}.review .option{margin-top:7px;cursor:default}.review .feedback{margin-top:10px}.review .answerline{font-size:14px;margin:7px 0}.small{font-size:13px;color:#53617b}.result .actions{justify-content:center}
+@media(max-width:560px){main{padding:8px 6px}header{padding:20px 17px}.body{padding:18px 13px}h2{font-size:18px}.option{padding:10px;gap:8px}.opttext .en{font-size:14px}.stats{grid-template-columns:1fr}.actions .btn{flex:1}.progressrow{font-size:13px}}
+</style></head><body><main><div class="shell"><header><div class="course">FEN09 · MODULE 04</div><h1>Quiz 4.2 – Sắp xếp các câu hỏi theo mức độ thử thách tăng dần</h1><span class="en" lang="en">Sequence Demanding Questions</span></header><section class="body" id="app" aria-live="polite"></section></div></main>
+<script>
+const questions=[
+  {
+    "vn": "Trình tự nào sau đây phù hợp nhất với việc phát triển kỹ năng tư duy của học sinh từ nhận biết thông tin đến đánh giá?",
+    "en": "Which sequence is most appropriate for developing students’ thinking skills from identifying information to evaluating?",
+    "options": [
+      [
+        "Đánh giá → Lập luận → So sánh → Nhận diện.",
+        "Evaluate → Reason → Compare → Identify."
+      ],
+      [
+        "So sánh → Đánh giá → Nhận diện → Lập luận.",
+        "Compare → Evaluate → Identify → Reason."
+      ],
+      [
+        "Nhận diện → So sánh → Lập luận → Đánh giá.",
+        "Identify → Compare → Reason → Evaluate."
+      ],
+      [
+        "Lập luận → Nhận diện → Đánh giá → So sánh.",
+        "Reason → Identify → Evaluate → Compare."
+      ]
+    ],
+    "correct": [
+      2
+    ],
+    "feedback": [
+      "Việc sắp xếp câu hỏi theo mức độ thử thách tăng dần giúp học sinh bắt đầu từ nhận diện thông tin, sau đó so sánh, lập luận và cuối cùng đưa ra nhận định dựa trên các tiêu chí.",
+      "Sequencing increasingly demanding questions helps students progress from identifying information to comparing, reasoning and finally making judgements based on criteria."
+    ]
+  },
+  {
+    "vn": "Ngoài việc xác định câu hỏi ở từng mức độ tư duy, giáo viên CLIL cần xác định thêm yếu tố nào?",
+    "en": "Besides identifying questions at each level of thinking, what else should CLIL teachers identify?",
+    "options": [
+      [
+        "Những minh chứng học sinh cần đưa ra để thể hiện khả năng tư duy và mức độ hiểu bài.",
+        "The evidence students need to produce to demonstrate their thinking and understanding."
+      ],
+      [
+        "Số lượng từ tiếng Anh học sinh phải sử dụng trong mỗi câu trả lời.",
+        "The number of English words students must use in each answer."
+      ],
+      [
+        "Thời lượng giáo viên sẽ giải thích đáp án.",
+        "The amount of time the teacher will spend explaining the answers."
+      ],
+      [
+        "Số lượng câu hỏi học sinh cần ghi chép vào vở.",
+        "The number of questions students need to copy into their notebooks."
+      ]
+    ],
+    "correct": [
+      0
+    ],
+    "feedback": [
+      "Evidence (Minh chứng) giúp giáo viên xác định học sinh có thực sự thực hiện được thao tác tư duy mà nhiệm vụ yêu cầu hay không, thay vì chỉ dựa vào đáp án đúng hoặc khả năng sử dụng tiếng Anh.",
+      "Evidence helps teachers determine whether students have actually performed the cognitive operation required by the task, rather than relying solely on correct answers or English proficiency."
+    ]
+  },
+  {
+    "vn": "Theo bài đọc, những loại câu hỏi nào sau đây giúp học sinh phát triển tư duy vượt ra ngoài việc ghi nhớ và nhận diện thông tin? Chọn tất cả đáp án đúng.",
+    "en": "According to the reading, which question types encourage students to think beyond recalling and identifying information? Select all correct answers.",
+    "options": [
+      [
+        "Câu hỏi suy luận",
+        "Reasoning questions"
+      ],
+      [
+        "Câu hỏi cụ thể",
+        "Concrete questions"
+      ],
+      [
+        "Câu hỏi sáng tạo",
+        "Creative questions"
+      ],
+      [
+        "Câu hỏi trừu tượng",
+        "Abstract questions"
+      ],
+      [
+        "Câu hỏi đánh giá",
+        "Evaluative questions"
+      ]
+    ],
+    "correct": [
+      0,
+      2,
+      3,
+      4
+    ],
+    "feedback": [
+      "Concrete Questions (Câu hỏi cụ thể) chủ yếu giúp học sinh nhớ và nhận diện thông tin. Các câu hỏi suy luận, sáng tạo, trừu tượng và đánh giá giúp học sinh tìm mối quan hệ, phát triển ý tưởng mới, nhận ra quy luật và đưa ra nhận định.",
+      "Concrete questions primarily prompt students to recall and identify information. Reasoning, creative, abstract and evaluative questions help students discover relationships, develop new ideas, recognise patterns and make judgements."
+    ],
+    "multi": true
+  },
+  {
+    "vn": "Trong bài Toán về số hạng và tổng, giáo viên đặt câu hỏi: “Em có tìm được cách khác để tạo thành tổng bằng 9 không?” Đây là loại câu hỏi nào?",
+    "en": "In a maths lesson on addends and sum, the teacher asks: “Can you find another way to make nine?” Which type of question is this?",
+    "options": [
+      [
+        "Câu hỏi cụ thể",
+        "Concrete question"
+      ],
+      [
+        "Câu hỏi sáng tạo",
+        "Creative question"
+      ],
+      [
+        "Câu hỏi đánh giá",
+        "Evaluative question"
+      ],
+      [
+        "Câu hỏi gợi nhớ",
+        "Recall question"
+      ]
+    ],
+    "correct": [
+      1
+    ],
+    "feedback": [
+      "Creative Questions (Câu hỏi sáng tạo) khuyến khích học sinh tìm ra cách làm mới hoặc đề xuất những phương án khác thay vì chỉ nhắc lại một đáp án đã biết.",
+      "Creative questions encourage students to discover new ways of doing something or propose alternatives rather than simply recalling a known answer."
+    ]
+  },
+  {
+    "vn": "Trong bài Toán, giáo viên yêu cầu học sinh quan sát hai phép tính 6 + 3 và 3 + 6, sau đó xác định quy luật mà các em nhận thấy. Loại câu hỏi này chủ yếu phát triển kiểu tư duy nào?",
+    "en": "In a maths lesson, the teacher asks students to observe the calculations 6 + 3 and 3 + 6 and identify a pattern. Which type of thinking does this question primarily develop?",
+    "options": [
+      [
+        "Tư duy cụ thể",
+        "Concrete thinking"
+      ],
+      [
+        "Ghi nhớ thông tin",
+        "Recall"
+      ],
+      [
+        "Nhận diện đối tượng",
+        "Identifying"
+      ],
+      [
+        "Tư duy trừu tượng",
+        "Abstract thinking"
+      ]
+    ],
+    "correct": [
+      3
+    ],
+    "feedback": [
+      "Abstract Questions (Câu hỏi trừu tượng) giúp học sinh vượt ra ngoài việc quan sát từng dữ kiện riêng lẻ để nhận ra quy luật và mối liên hệ giữa các thông tin.",
+      "Abstract questions help students move beyond observing individual facts to recognise patterns and connections between pieces of information."
+    ]
+  },
+  {
+    "vn": "Khi một học sinh chưa có đủ năng lực tiếng Anh để trả lời một câu hỏi yêu cầu tư duy bậc cao, giáo viên CLIL nên làm gì?",
+    "en": "When a student does not yet have sufficient English proficiency to answer a question requiring higher-order thinking, what should a CLIL teacher do?",
+    "options": [
+      [
+        "Thay thế câu hỏi bằng một câu hỏi ghi nhớ đơn giản hơn.",
+        "Replace the question with a simpler recall question."
+      ],
+      [
+        "Cung cấp ngay câu trả lời bằng tiếng Anh để học sinh ghi nhớ.",
+        "Immediately provide the answer in English for the student to memorise."
+      ],
+      [
+        "Cho phép học sinh suy nghĩ và trả lời bằng tiếng mẹ đẻ khi cần, sau đó hỗ trợ các em diễn đạt lại ý bằng tiếng Anh.",
+        "Allow the student to think and respond in their first language when needed, then support them in expressing the idea in English."
+      ],
+      [
+        "Chỉ đặt câu hỏi tư duy bậc cao khi học sinh đã thành thạo tiếng Anh.",
+        "Ask higher-order thinking questions only when the student has become proficient in English."
+      ]
+    ],
+    "correct": [
+      2
+    ],
+    "feedback": [
+      "Việc sử dụng First Language – L1 (Tiếng mẹ đẻ) khi cần thiết giúp duy trì mức độ thử thách về tư duy. Sau khi học sinh hình thành ý tưởng, giáo viên có thể cung cấp Sentence Frames (Khung câu) để hỗ trợ các em diễn đạt bằng tiếng Anh.",
+      "Using the first language (L1) when necessary helps maintain the cognitive challenge. Once students have developed their ideas, teachers can provide sentence frames to support them in expressing those ideas in English."
+    ]
+  },
+  {
+    "vn": "Những công cụ nào sau đây phù hợp để hỗ trợ học sinh diễn đạt tư duy trong lớp học CLIL? Chọn tất cả đáp án đúng.",
+    "en": "Which of the following tools are appropriate for supporting students in expressing their thinking in a CLIL classroom? Select all correct answers.",
+    "options": [
+      [
+        "Bảng từ",
+        "Word Banks"
+      ],
+      [
+        "Tranh ảnh có dán nhãn",
+        "Labelled Visuals"
+      ],
+      [
+        "Vật thật",
+        "Objects"
+      ],
+      [
+        "Khung câu",
+        "Sentence Frames"
+      ],
+      [
+        "Câu trả lời hoàn chỉnh để học sinh sao chép mà không cần suy nghĩ.",
+        "Complete answers for students to copy without having to think."
+      ]
+    ],
+    "correct": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "feedback": [
+      "Các công cụ hỗ trợ ngôn ngữ giúp học sinh tiếp cận nội dung và diễn đạt ý tưởng của mình dễ dàng hơn. Tuy nhiên, sự hỗ trợ không được thay thế quá trình tư duy của học sinh.",
+      "Language support tools help students access subject content and express their ideas more easily. However, such support should not replace students’ own thinking."
+    ],
+    "multi": true
+  },
+  {
+    "vn": "Wait Time (Thời gian chờ) giúp học sinh có thêm thời gian xử lý kiến thức và ngôn ngữ trước khi trả lời, từ đó có thể đưa ra câu trả lời đầy đủ hơn và tham gia tích cực hơn vào hoạt động học tập.",
+    "en": "Wait time gives students additional time to process content and language before responding, enabling them to provide more developed answers and participate more actively in learning activities.",
+    "options": [
+      [
+        "Đúng",
+        "True"
+      ],
+      [
+        "Sai",
+        "False"
+      ]
+    ],
+    "correct": [
+      0
+    ],
+    "feedback": [
+      "Wait Time (Thời gian chờ) đặc biệt quan trọng trong lớp học CLIL vì học sinh cần xử lý đồng thời kiến thức môn học và ngôn ngữ. Thời gian chờ còn giúp các em bổ sung ý kiến của bạn và đưa ra những ý tưởng khác.",
+      "Wait time is particularly important in CLIL classrooms because students need to process both subject content and language. It also enables students to build on their peers’ responses and offer alternative ideas."
+    ],
+    "tf": true
+  },
+  {
+    "vn": "Trong bài Toán về số hạng và tổng, giáo viên hỏi học sinh: “Vì sao tổng không thay đổi khi đổi chỗ hai nhóm que tính?” Phản hồi nào sau đây cung cấp minh chứng rõ nhất về khả năng lập luận (Reasoning) của học sinh?",
+    "en": "In a maths lesson on addends and sum, the teacher asks students: “Why does the sum stay the same when we swap the two groups of counters?” Which of the following student responses provides the strongest evidence of reasoning?",
+    "options": [
+      [
+        "Học sinh trả lời rằng tổng bằng 9.",
+        "The student answers that the sum is nine."
+      ],
+      [
+        "Học sinh đọc lại câu mẫu do giáo viên cung cấp mà không giải thích thêm.",
+        "The student repeats the sentence frame provided by the teacher without further explanation."
+      ],
+      [
+        "Học sinh chỉ vào hai nhóm que tính.",
+        "The student points to the two groups of counters."
+      ],
+      [
+        "Học sinh đổi chỗ hai nhóm que tính và giải thích rằng tổng không thay đổi vì số lượng que trong mỗi nhóm vẫn giữ nguyên.",
+        "The student swaps the two groups of counters and explains that the sum remains unchanged because the number of counters in each group stays the same."
+      ]
+    ],
+    "correct": [
+      3
+    ],
+    "feedback": [
+      "Minh chứng rõ ràng về Reasoning (Lập luận) không chỉ là việc học sinh đưa ra đáp án đúng mà còn thể hiện khả năng giải thích bằng lý lẽ và bằng chứng. Trong tình huống này, học sinh sử dụng thao tác thực tế với que tính để làm cơ sở cho lời giải thích của mình.",
+      "Strong evidence of reasoning involves more than providing a correct answer; it demonstrates the ability to explain using reasons and evidence. In this scenario, the student uses practical manipulation of the counters to support the explanation."
+    ]
+  }
+];
+let index=0,selected=[],locked=false,records=[];
+const app=document.getElementById("app"),letters="ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const bi=(vn,en)=>esc(vn)+(en?'<span class="en" lang="en">'+esc(en)+'</span>':'');
+const isCorrect=(q,a)=>q.correct.length===a.length&&q.correct.every(x=>a.includes(x));
+function button(id,vn,en,cls='',disabled=false){return '<button id="'+id+'" class="btn '+cls+'" '+(disabled?'disabled':'')+'>'+bi(vn,en)+'</button>'}
+function options(q,a,done,review=false){return q.options.map((o,i)=>{let good=done&&q.correct.includes(i),bad=done&&a.includes(i)&&!good,chosen=a.includes(i);return '<label class="option '+(chosen?'selected ':'')+(done?'locked ':'')+(good?'correct':bad?'wrong':'')+'">'+(review?'':'<input type="'+(q.multi?'checkbox':'radio')+'" name="answer" value="'+i+'" '+(chosen?'checked ':'')+(done?'disabled':'')+'>')+'<span class="letter">'+letters[i]+'.</span><span class="opttext">'+bi(...o)+'</span>'+(good?'<span class="status" aria-label="Đáp án đúng / Correct answer">✓</span>':bad?'<span class="status" aria-label="Đáp án sai / Incorrect answer">×</span>':'')+'</label>'}).join('')}
+function feedback(q,a){const good=isCorrect(q,a);return '<div class="feedback '+(good?'':'error')+'" role="status"><strong>'+bi(good?'Chính xác!':'Chưa chính xác.',good?'Correct!':'Incorrect.')+'</strong><p>'+bi(...q.feedback)+'</p></div>'}
+function render(){const q=questions[index];app.innerHTML='<div class="progressrow"><span>Câu '+(index+1)+'/'+questions.length+' · Question '+(index+1)+'/'+questions.length+'</span><span>'+Math.round((index+1)/questions.length*100)+'%</span></div><div class="track"><div class="fill" style="width:'+((index+1)/questions.length*100)+'%"></div></div><div class="type">'+(q.multi?'Chọn nhiều đáp án | Multiple answers':q.tf?'Đúng / Sai | True / False':'Chọn một đáp án | Multiple choice')+'</div><h2 id="question" tabindex="-1">'+bi(q.vn,q.en)+'</h2>'+(q.scenario?'<div class="scenario">'+esc(q.scenario)+'</div>':'')+'<div class="options" role="group" aria-labelledby="question">'+options(q,selected,locked)+'</div>'+(locked?feedback(q,selected):'')+'<div class="actions">'+(locked?button('next',index===questions.length-1?'Xem kết quả':'Câu tiếp theo',index===questions.length-1?'View results':'Next question'):button('check','Kiểm tra đáp án','Check answer','',!selected.length))+'</div>';
+if(!locked){app.querySelectorAll('input').forEach(el=>el.addEventListener('change',()=>{selected=[...app.querySelectorAll('input:checked')].map(e=>Number(e.value));app.querySelectorAll('.option').forEach(l=>l.classList.toggle('selected',l.querySelector('input').checked));document.getElementById('check').disabled=!selected.length}));document.getElementById('check').onclick=()=>{if(!selected.length||locked)return;records[index]=[...selected];locked=true;render();document.getElementById('next').focus()}}else document.getElementById('next').onclick=()=>{if(index===questions.length-1){results();return}index++;selected=[];locked=false;render();document.getElementById('question').focus();window.scrollTo(0,0)}
+}
+function retry(){index=0;selected=[];locked=false;records=[];render();window.scrollTo(0,0)}
+function results(){let score=questions.reduce((n,q,i)=>n+Number(isCorrect(q,records[i]||[])),0),pct=Math.round(100*score/questions.length);app.innerHTML='<div class="result"><h2>'+bi('Kết quả bài kiểm tra','Quiz results')+'</h2><div class="circle" style="--p:'+pct+'"><div class="circlein">'+pct+'%</div></div><div class="stats"><div class="stat"><strong>'+score+'</strong>'+bi('Số câu đúng','Correct answers')+'</div><div class="stat"><strong>'+(questions.length-score)+'</strong>'+bi('Số câu sai','Incorrect answers')+'</div><div class="stat"><strong>'+score+'/'+questions.length+'</strong>'+bi('Điểm số','Score')+'</div></div><div class="actions">'+button('review','Xem lại đáp án','Review answers','secondary')+button('retry','Làm lại bài','Retry quiz')+'</div></div>';document.getElementById('retry').onclick=retry;document.getElementById('review').onclick=review;window.scrollTo(0,0)}
+function review(){app.innerHTML='<h2>'+bi('Xem lại đáp án','Review answers')+'</h2>'+questions.map((q,i)=>'<article class="review"><div class="type">Câu '+(i+1)+' · Question '+(i+1)+'</div><h3>'+bi(q.vn,q.en)+'</h3>'+(q.scenario?'<div class="scenario">'+esc(q.scenario)+'</div>':'')+'<div class="answerline"><strong>'+bi('Đáp án đã chọn: '+records[i].map(x=>letters[x]).join(', '),'Your answer: '+records[i].map(x=>letters[x]).join(', '))+'</strong></div><div class="answerline">'+bi('Đáp án đúng: '+q.correct.map(x=>letters[x]).join(', '),'Correct answer: '+q.correct.map(x=>letters[x]).join(', '))+'</div>'+options(q,records[i],true,true)+feedback(q,records[i])+'</article>').join('')+'<div class="actions">'+button('back','Kết quả','Results','secondary')+button('retry','Làm lại bài','Retry quiz')+'</div>';document.getElementById('back').onclick=results;document.getElementById('retry').onclick=retry;window.scrollTo(0,0)}
+render();
+</script></body></html>
