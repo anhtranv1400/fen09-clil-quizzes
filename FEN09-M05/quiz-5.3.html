@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>FEN09 | Quiz 5.3</title>
+<style>
+:root{color-scheme:light;--navy:#192d53;--gold:#c6b68c;--bg:#f1f3f8;--line:#d7dee9;--green:#eaf5ee;--red:#fdecec;--ink:#000}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);font:16px/1.5 Arial,"Be Vietnam Pro",sans-serif;color:var(--ink)}button,input{font:inherit}button{cursor:pointer}button:disabled{cursor:default}button:focus-visible,input:focus-visible{outline:3px solid #947b43;outline-offset:3px}
+main{max-width:960px;margin:auto;padding:22px 18px 28px}.shell{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:0 6px 22px #192d530c}
+header{background:var(--navy);color:white;padding:26px 30px 22px;border-bottom:4px solid var(--gold)}.course{font-size:12px;letter-spacing:1px;color:#e1d4b1;font-weight:700}h1{font-size:clamp(21px,3vw,29px);line-height:1.3;margin:6px 0 3px}header .en{color:#fff;font-size:16px}.body{padding:26px 30px}.progressrow{display:flex;justify-content:space-between;gap:10px;color:var(--navy);font-weight:700;font-size:14px}.track{background:#e3e8f0;height:6px;border-radius:10px;overflow:hidden;margin:8px 0 24px}.fill{height:100%;background:var(--navy);transition:width .18s}.en{display:block;font-style:italic;font-weight:400;margin-top:3px}h2{font-size:21px;line-height:1.45;margin:0 0 16px}.type{font-size:13px;color:#53617b;margin-bottom:7px}.scenario{background:var(--bg);padding:13px;text-align:center;font-size:25px;font-weight:bold;border-radius:6px;margin:12px 0 18px}.options{display:grid;gap:10px}.option{display:flex;align-items:flex-start;gap:12px;border:1px solid var(--line);border-radius:7px;padding:12px 14px;background:#fff;color:#000;cursor:pointer;transition:background .12s;border-width:2px}.option *{color:#000!important;opacity:1!important}.option:hover:not(.locked){border-color:#8b9ab5}.option.selected{border-color:var(--navy);background:#eef2fa}.option.correct{border-color:#39805b;background:var(--green)}.option.wrong{border-color:#b74747;background:var(--red)}.option.locked{cursor:default}.option input{accent-color:var(--navy);margin:5px 0 0;width:17px;height:17px;flex-shrink:0}.letter{font-weight:700;margin-top:1px;min-width:18px}.opttext{flex:1;min-width:0;overflow-wrap:anywhere}.opttext .en{font-size:15px}.status{align-self:center;font-weight:700;font-size:17px}.actions{display:flex;justify-content:flex-end;gap:10px;flex-wrap:wrap;margin-top:20px}.btn{background:var(--navy);color:white;border:1px solid var(--navy);padding:11px 20px;border-radius:6px;font-weight:700;text-align:center;line-height:1.3}.btn .en{font-weight:400;font-size:13px}.btn:disabled{opacity:.45}.btn.secondary{background:white;color:var(--navy)}.feedback{padding:15px 17px;border-radius:7px;margin-top:18px;background:var(--green);border-left:4px solid #39805b}.feedback.error{background:var(--red);border-color:#b74747}.feedback p{margin:8px 0 0}.feedback .en{font-size:15px}.result{text-align:center}.circle{width:132px;height:132px;border-radius:50%;display:grid;place-items:center;margin:15px auto;background:conic-gradient(var(--navy) calc(var(--p)*1%),#e3e8f0 0)}.circlein{width:112px;height:112px;border-radius:50%;background:white;display:grid;place-content:center;font-size:30px;color:var(--navy);font-weight:700}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:20px 0}.stat{background:var(--bg);padding:14px 8px;border-radius:7px}.stat strong{font-size:25px;display:block;color:var(--navy)}.stat .en{font-size:13px}.review{border:1px solid var(--line);border-radius:7px;margin:14px 0;padding:15px}.review h3{font-size:16px;margin:5px 0 10px}.review .option{margin-top:7px;cursor:default}.review .feedback{margin-top:10px}.review .answerline{font-size:14px;margin:7px 0}.small{font-size:13px;color:#53617b}.result .actions{justify-content:center}
+@media(max-width:560px){main{padding:8px 6px}header{padding:20px 17px}.body{padding:18px 13px}h2{font-size:18px}.option{padding:10px;gap:8px}.opttext .en{font-size:14px}.stats{grid-template-columns:1fr}.actions .btn{flex:1}.progressrow{font-size:13px}}
+</style></head><body><main><div class="shell"><header><div class="course">FEN09 · MODULE 05</div><h1>Quiz 5.3 – Đánh giá khả năng vận dụng kỹ năng vào nhiệm vụ mới</h1><span class="en" lang="en">Assess the Transfer of Learning Skills</span></header><section class="body" id="app" aria-live="polite"></section></div></main>
+<script>
+const questions=[
+  {
+    "vn": "Transfer of Learning Skills (Vận dụng kỹ năng học tập vào nhiệm vụ mới) được hiểu là gì?",
+    "en": "What does the transfer of learning skills mean?",
+    "options": [
+      [
+        "Học sinh lặp lại chính xác nhiệm vụ đã học theo hướng dẫn của giáo viên.",
+        "Students repeat exactly the same task by following the teacher’s instructions."
+      ],
+      [
+        "Học sinh ghi nhớ tên và định nghĩa của một kỹ năng học tập.",
+        "Students memorise the name and definition of a learning skill."
+      ],
+      [
+        "Học sinh sử dụng lại một kỹ năng đã học trong một nhiệm vụ hoặc bối cảnh mới.",
+        "Students reuse a previously learned skill in a new task or context."
+      ],
+      [
+        "Học sinh sao chép cách thực hiện nhiệm vụ của bạn.",
+        "Students copy another student’s approach to completing a task."
+      ]
+    ],
+    "correct": [
+      2
+    ],
+    "feedback": [
+      "Transfer (Vận dụng sang nhiệm vụ mới) xảy ra khi học sinh biết áp dụng kiến thức hoặc kỹ năng đã học vào một tình huống khác, thay vì chỉ lặp lại nhiệm vụ quen thuộc.",
+      "Transfer occurs when students apply previously learned knowledge or skills in a different situation rather than simply repeating a familiar task."
+    ]
+  },
+  {
+    "vn": "Theo Bentley (2010), vì sao các kỹ năng học tập được nhấn mạnh có thể khác nhau giữa các môn học?",
+    "en": "According to Bentley (2010), why may different learning skills be emphasised across curriculum subjects?",
+    "options": [
+      [
+        "Vì mỗi môn học có đặc điểm nội dung, yêu cầu và tiêu chí đánh giá khác nhau.",
+        "Because each subject has different content characteristics, demands and assessment criteria."
+      ],
+      [
+        "Vì kỹ năng học tập chỉ có thể được sử dụng trong một môn học nhất định.",
+        "Because learning skills can only be used in one particular subject."
+      ],
+      [
+        "Vì mỗi môn học sử dụng một hệ thống ngôn ngữ hoàn toàn khác nhau.",
+        "Because each subject uses an entirely different language system."
+      ],
+      [
+        "Vì giáo viên không cần phát triển những kỹ năng học tập chung giữa các môn.",
+        "Because teachers do not need to develop shared learning skills across subjects."
+      ]
+    ],
+    "correct": [
+      0
+    ],
+    "feedback": [
+      "Các môn học có Subject Demands (Yêu cầu đặc thù của môn học) khác nhau. Ví dụ, môn Toán có thể nhấn mạnh độ chính xác của kết quả, trong khi môn Mĩ thuật chú trọng quá trình sáng tạo và hoàn thiện sản phẩm.",
+      "Different subjects have different subject demands. For example, mathematics may emphasise the accuracy of results, while art focuses on the creative process and the development of a final product."
+    ]
+  },
+  {
+    "vn": "Những minh chứng nào sau đây giúp giáo viên đánh giá việc học sinh thực sự sử dụng kỹ năng học tập? Chọn tất cả đáp án đúng.",
+    "en": "Which of the following provide evidence that students are actually using learning skills? Select all correct answers.",
+    "options": [
+      [
+        "Bảng dữ liệu cho thấy học sinh đã ghi thông tin vào đúng các cột.",
+        "A data table showing that students have recorded information in the correct columns."
+      ],
+      [
+        "Học sinh khẳng định rằng mình biết cách sửa bài nhưng không có hành động hoặc sản phẩm minh chứng.",
+        "Students claim that they know how to revise their work without providing any observable action or product."
+      ],
+      [
+        "Bản nháp và bản chỉnh sửa cho thấy học sinh đã điều chỉnh sản phẩm dựa trên phản hồi.",
+        "A draft and revised version showing that students have improved their work in response to feedback."
+      ],
+      [
+        "Bảng kiểm và những lỗi đã được học sinh tự phát hiện, chỉnh sửa.",
+        "A checklist and errors that students have independently identified and corrected."
+      ]
+    ],
+    "correct": [
+      0,
+      2,
+      3
+    ],
+    "feedback": [
+      "Observable Actions (Hành vi quan sát được) và các sản phẩm học tập cụ thể cung cấp Evidence (Minh chứng) để giáo viên đánh giá việc học sinh thực sự sử dụng kỹ năng, thay vì chỉ dựa vào lời khẳng định của các em.",
+      "Observable actions and concrete learning products provide evidence that teachers can use to assess students’ actual use of skills rather than relying solely on students’ claims."
+    ],
+    "multi": true
+  },
+  {
+    "vn": "Trong bài Toán về số hạng và tổng, học sinh đã được hướng dẫn cách kiểm tra kết quả bằng que tính và tự sửa phép tính khi phát hiện lỗi. Ở một bài học sau về đo độ dài, hành vi nào thể hiện rõ nhất việc học sinh đã vận dụng kỹ năng tự kiểm tra vào nhiệm vụ mới?",
+    "en": "In a maths lesson on addends and sum, students were taught how to check their results using counters and independently correct errors. In a later lesson on measuring length, which behaviour most clearly demonstrates the transfer of self-checking skills?",
+    "options": [
+      [
+        "Học sinh chờ giáo viên kiểm tra và thông báo kết quả đúng.",
+        "Students wait for the teacher to check and announce the correct result."
+      ],
+      [
+        "Học sinh chép số đo của bạn vào bảng kết quả.",
+        "Students copy their partner’s measurements into the results table."
+      ],
+      [
+        "Học sinh thực hiện lại bài tập cộng đã học trước đó.",
+        "Students repeat the addition exercise from the previous lesson."
+      ],
+      [
+        "Học sinh tự đối chiếu số đo trên thước với số đã ghi và sửa lại kết quả nếu phát hiện sai lệch.",
+        "Students independently check the ruler reading against the recorded measurement and correct the result if they identify a mismatch."
+      ]
+    ],
+    "correct": [
+      3
+    ],
+    "feedback": [
+      "Học sinh đã thực hiện Transfer (Vận dụng sang nhiệm vụ mới) khi sử dụng lại quy trình Self-checking (Tự kiểm tra) trong một nhiệm vụ khác mà không cần giáo viên nhắc nhở.",
+      "Students demonstrate transfer when they reuse a self-checking routine in a different task without requiring teacher reminders."
+    ]
+  },
+  {
+    "vn": "Trong bài Khoa học, học sinh đã học cách chuyển dữ liệu quan sát từ bảng thành biểu đồ. Tình huống nào sau đây thể hiện rõ nhất khả năng vận dụng kỹ năng này sang một môn học khác?",
+    "en": "In a science lesson, students learned how to convert observation data from a table into a chart. Which of the following situations most clearly demonstrates the transfer of this skill to another subject?",
+    "options": [
+      [
+        "Trong bài Địa lý, học sinh sao chép biểu đồ dân số có sẵn trong sách giáo khoa.",
+        "In geography, students copy an existing population chart from the textbook."
+      ],
+      [
+        "Trong bài Địa lý, học sinh tự lựa chọn cách biểu diễn dữ liệu dân số trong bảng bằng biểu đồ phù hợp.",
+        "In geography, students independently choose a suitable chart to represent population data from a table."
+      ],
+      [
+        "Trong bài Khoa học, học sinh lặp lại đúng bài tập chuyển đổi dữ liệu đã thực hiện.",
+        "In science, students repeat exactly the same data transformation exercise."
+      ],
+      [
+        "Trong bài Địa lý, học sinh nhắc lại định nghĩa của biểu đồ.",
+        "In geography, students recall the definition of a chart."
+      ]
+    ],
+    "correct": [
+      1
+    ],
+    "feedback": [
+      "Transforming Information (Chuyển đổi thông tin) là một kỹ năng có thể vận dụng ở nhiều môn học. Việc học sinh tự sử dụng kỹ năng này trong môn Địa lý cho thấy các em có thể chuyển giao kỹ năng đã học sang một bối cảnh mới.",
+      "Transforming information is a learning skill that can be applied across curriculum subjects. Independently using this skill in geography demonstrates the ability to transfer previously learned skills to a new context."
+    ]
+  },
+  {
+    "vn": "Việc học sinh hoàn thành chính xác một nhiệm vụ quen thuộc dưới sự hướng dẫn từng bước của giáo viên là đủ để kết luận rằng học sinh đã có thể tự vận dụng kỹ năng học tập vào những nhiệm vụ mới.",
+    "en": "Successfully completing a familiar task under the teacher’s step-by-step guidance is sufficient evidence that students can independently transfer the learning skill to new tasks.",
+    "options": [
+      [
+        "Đúng",
+        "True"
+      ],
+      [
+        "Sai",
+        "False"
+      ]
+    ],
+    "correct": [
+      1
+    ],
+    "feedback": [
+      "Hoàn thành một nhiệm vụ quen thuộc dưới sự hướng dẫn của giáo viên chưa đủ để chứng minh Transfer (Khả năng vận dụng sang nhiệm vụ mới). Giáo viên cần quan sát cách học sinh lựa chọn và sử dụng kỹ năng trong một nhiệm vụ hoặc bối cảnh khác, với mức độ hỗ trợ giảm dần.",
+      "Completing a familiar task under teacher guidance is not sufficient evidence of transfer. Teachers need to observe how students select and use the skill in a different task or context with gradually reduced support."
+    ],
+    "tf": true
+  }
+];
+let index=0,selected=[],locked=false,records=[];
+const app=document.getElementById("app"),letters="ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const bi=(vn,en)=>esc(vn)+(en?'<span class="en" lang="en">'+esc(en)+'</span>':'');
+const isCorrect=(q,a)=>q.correct.length===a.length&&q.correct.every(x=>a.includes(x));
+function button(id,vn,en,cls='',disabled=false){return '<button id="'+id+'" class="btn '+cls+'" '+(disabled?'disabled':'')+'>'+bi(vn,en)+'</button>'}
+function options(q,a,done,review=false){return q.options.map((o,i)=>{let good=done&&q.correct.includes(i),bad=done&&a.includes(i)&&!good,chosen=a.includes(i);return '<label class="option '+(chosen?'selected ':'')+(done?'locked ':'')+(good?'correct':bad?'wrong':'')+'">'+(review?'':'<input type="'+(q.multi?'checkbox':'radio')+'" name="answer" value="'+i+'" '+(chosen?'checked ':'')+(done?'disabled':'')+'>')+'<span class="letter">'+letters[i]+'.</span><span class="opttext">'+bi(...o)+'</span>'+(good?'<span class="status" aria-label="Đáp án đúng / Correct answer">✓</span>':bad?'<span class="status" aria-label="Đáp án sai / Incorrect answer">×</span>':'')+'</label>'}).join('')}
+function feedback(q,a){const good=isCorrect(q,a);return '<div class="feedback '+(good?'':'error')+'" role="status"><strong>'+bi(good?'Chính xác!':'Chưa chính xác.',good?'Correct!':'Incorrect.')+'</strong><p>'+bi(...q.feedback)+'</p></div>'}
+function render(){const q=questions[index];app.innerHTML='<div class="progressrow"><span>Câu '+(index+1)+'/'+questions.length+' · Question '+(index+1)+'/'+questions.length+'</span><span>'+Math.round((index+1)/questions.length*100)+'%</span></div><div class="track"><div class="fill" style="width:'+((index+1)/questions.length*100)+'%"></div></div><div class="type">'+(q.multi?'Chọn nhiều đáp án | Multiple answers':q.tf?'Đúng / Sai | True / False':'Chọn một đáp án | Multiple choice')+'</div><h2 id="question" tabindex="-1">'+bi(q.vn,q.en)+'</h2>'+(q.scenario?'<div class="scenario">'+esc(q.scenario)+'</div>':'')+'<div class="options" role="group" aria-labelledby="question">'+options(q,selected,locked)+'</div>'+(locked?feedback(q,selected):'')+'<div class="actions">'+(locked?button('next',index===questions.length-1?'Xem kết quả':'Câu tiếp theo',index===questions.length-1?'View results':'Next question'):button('check','Kiểm tra đáp án','Check answer','',!selected.length))+'</div>';
+if(!locked){app.querySelectorAll('input').forEach(el=>el.addEventListener('change',()=>{selected=[...app.querySelectorAll('input:checked')].map(e=>Number(e.value));app.querySelectorAll('.option').forEach(l=>l.classList.toggle('selected',l.querySelector('input').checked));document.getElementById('check').disabled=!selected.length}));document.getElementById('check').onclick=()=>{if(!selected.length||locked)return;records[index]=[...selected];locked=true;render();document.getElementById('next').focus()}}else document.getElementById('next').onclick=()=>{if(index===questions.length-1){results();return}index++;selected=[];locked=false;render();document.getElementById('question').focus();window.scrollTo(0,0)}
+}
+function retry(){index=0;selected=[];locked=false;records=[];render();window.scrollTo(0,0)}
+function results(){let score=questions.reduce((n,q,i)=>n+Number(isCorrect(q,records[i]||[])),0),pct=Math.round(100*score/questions.length);app.innerHTML='<div class="result"><h2>'+bi('Kết quả bài kiểm tra','Quiz results')+'</h2><div class="circle" style="--p:'+pct+'"><div class="circlein">'+pct+'%</div></div><div class="stats"><div class="stat"><strong>'+score+'</strong>'+bi('Số câu đúng','Correct answers')+'</div><div class="stat"><strong>'+(questions.length-score)+'</strong>'+bi('Số câu sai','Incorrect answers')+'</div><div class="stat"><strong>'+score+'/'+questions.length+'</strong>'+bi('Điểm số','Score')+'</div></div><div class="actions">'+button('review','Xem lại đáp án','Review answers','secondary')+button('retry','Làm lại bài','Retry quiz')+'</div></div>';document.getElementById('retry').onclick=retry;document.getElementById('review').onclick=review;window.scrollTo(0,0)}
+function review(){app.innerHTML='<h2>'+bi('Xem lại đáp án','Review answers')+'</h2>'+questions.map((q,i)=>'<article class="review"><div class="type">Câu '+(i+1)+' · Question '+(i+1)+'</div><h3>'+bi(q.vn,q.en)+'</h3>'+(q.scenario?'<div class="scenario">'+esc(q.scenario)+'</div>':'')+'<div class="answerline"><strong>'+bi('Đáp án đã chọn: '+records[i].map(x=>letters[x]).join(', '),'Your answer: '+records[i].map(x=>letters[x]).join(', '))+'</strong></div><div class="answerline">'+bi('Đáp án đúng: '+q.correct.map(x=>letters[x]).join(', '),'Correct answer: '+q.correct.map(x=>letters[x]).join(', '))+'</div>'+options(q,records[i],true,true)+feedback(q,records[i])+'</article>').join('')+'<div class="actions">'+button('back','Kết quả','Results','secondary')+button('retry','Làm lại bài','Retry quiz')+'</div>';document.getElementById('back').onclick=results;document.getElementById('retry').onclick=retry;window.scrollTo(0,0)}
+render();
+</script></body></html>

@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>FEN09 | Quiz 5.2</title>
+<style>
+:root{color-scheme:light;--navy:#192d53;--gold:#c6b68c;--bg:#f1f3f8;--line:#d7dee9;--green:#eaf5ee;--red:#fdecec;--ink:#000}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);font:16px/1.5 Arial,"Be Vietnam Pro",sans-serif;color:var(--ink)}button,input{font:inherit}button{cursor:pointer}button:disabled{cursor:default}button:focus-visible,input:focus-visible{outline:3px solid #947b43;outline-offset:3px}
+main{max-width:960px;margin:auto;padding:22px 18px 28px}.shell{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:0 6px 22px #192d530c}
+header{background:var(--navy);color:white;padding:26px 30px 22px;border-bottom:4px solid var(--gold)}.course{font-size:12px;letter-spacing:1px;color:#e1d4b1;font-weight:700}h1{font-size:clamp(21px,3vw,29px);line-height:1.3;margin:6px 0 3px}header .en{color:#fff;font-size:16px}.body{padding:26px 30px}.progressrow{display:flex;justify-content:space-between;gap:10px;color:var(--navy);font-weight:700;font-size:14px}.track{background:#e3e8f0;height:6px;border-radius:10px;overflow:hidden;margin:8px 0 24px}.fill{height:100%;background:var(--navy);transition:width .18s}.en{display:block;font-style:italic;font-weight:400;margin-top:3px}h2{font-size:21px;line-height:1.45;margin:0 0 16px}.type{font-size:13px;color:#53617b;margin-bottom:7px}.scenario{background:var(--bg);padding:13px;text-align:center;font-size:25px;font-weight:bold;border-radius:6px;margin:12px 0 18px}.options{display:grid;gap:10px}.option{display:flex;align-items:flex-start;gap:12px;border:1px solid var(--line);border-radius:7px;padding:12px 14px;background:#fff;color:#000;cursor:pointer;transition:background .12s;border-width:2px}.option *{color:#000!important;opacity:1!important}.option:hover:not(.locked){border-color:#8b9ab5}.option.selected{border-color:var(--navy);background:#eef2fa}.option.correct{border-color:#39805b;background:var(--green)}.option.wrong{border-color:#b74747;background:var(--red)}.option.locked{cursor:default}.option input{accent-color:var(--navy);margin:5px 0 0;width:17px;height:17px;flex-shrink:0}.letter{font-weight:700;margin-top:1px;min-width:18px}.opttext{flex:1;min-width:0;overflow-wrap:anywhere}.opttext .en{font-size:15px}.status{align-self:center;font-weight:700;font-size:17px}.actions{display:flex;justify-content:flex-end;gap:10px;flex-wrap:wrap;margin-top:20px}.btn{background:var(--navy);color:white;border:1px solid var(--navy);padding:11px 20px;border-radius:6px;font-weight:700;text-align:center;line-height:1.3}.btn .en{font-weight:400;font-size:13px}.btn:disabled{opacity:.45}.btn.secondary{background:white;color:var(--navy)}.feedback{padding:15px 17px;border-radius:7px;margin-top:18px;background:var(--green);border-left:4px solid #39805b}.feedback.error{background:var(--red);border-color:#b74747}.feedback p{margin:8px 0 0}.feedback .en{font-size:15px}.result{text-align:center}.circle{width:132px;height:132px;border-radius:50%;display:grid;place-items:center;margin:15px auto;background:conic-gradient(var(--navy) calc(var(--p)*1%),#e3e8f0 0)}.circlein{width:112px;height:112px;border-radius:50%;background:white;display:grid;place-content:center;font-size:30px;color:var(--navy);font-weight:700}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:20px 0}.stat{background:var(--bg);padding:14px 8px;border-radius:7px}.stat strong{font-size:25px;display:block;color:var(--navy)}.stat .en{font-size:13px}.review{border:1px solid var(--line);border-radius:7px;margin:14px 0;padding:15px}.review h3{font-size:16px;margin:5px 0 10px}.review .option{margin-top:7px;cursor:default}.review .feedback{margin-top:10px}.review .answerline{font-size:14px;margin:7px 0}.small{font-size:13px;color:#53617b}.result .actions{justify-content:center}
+@media(max-width:560px){main{padding:8px 6px}header{padding:20px 17px}.body{padding:18px 13px}h2{font-size:18px}.option{padding:10px;gap:8px}.opttext .en{font-size:14px}.stats{grid-template-columns:1fr}.actions .btn{flex:1}.progressrow{font-size:13px}}
+</style></head><body><main><div class="shell"><header><div class="course">FEN09 · MODULE 05</div><h1>Quiz 5.2 – Phát triển kỹ năng học tập cho học sinh</h1><span class="en" lang="en">Develop Students’ Learning Skills</span></header><section class="body" id="app" aria-live="polite"></section></div></main>
+<script>
+const questions=[
+  {
+    "vn": "Theo chu trình phát triển kỹ năng học tập được giới thiệu trong bài đọc, trình tự nào sau đây là phù hợp nhất?",
+    "en": "According to the learning skills development cycle introduced in the reading, which sequence is most appropriate?",
+    "options": [
+      [
+        "Tự kiểm tra và sửa → Làm mẫu → Vận dụng sang nhiệm vụ mới → Thực hành có hỗ trợ.",
+        "Check and revise → Model → Transfer → Practise with support."
+      ],
+      [
+        "Thực hành có hỗ trợ → Vận dụng sang nhiệm vụ mới → Làm mẫu → Tự kiểm tra và sửa.",
+        "Practise with support → Transfer → Model → Check and revise."
+      ],
+      [
+        "Làm mẫu → Thực hành có hỗ trợ → Tự kiểm tra và sửa → Vận dụng sang nhiệm vụ mới.",
+        "Model → Practise with support → Check and revise → Transfer."
+      ],
+      [
+        "Vận dụng sang nhiệm vụ mới → Tự kiểm tra và sửa → Làm mẫu → Thực hành có hỗ trợ.",
+        "Transfer → Check and revise → Model → Practise with support."
+      ]
+    ],
+    "correct": [
+      2
+    ],
+    "feedback": [
+      "Chu trình phát triển kỹ năng học tập gồm bốn bước: Modelling (Làm mẫu), Practice with Support (Thực hành có hỗ trợ), Checking and Revising (Tự kiểm tra và sửa) và Transfer (Vận dụng sang nhiệm vụ mới). Chu trình này giúp học sinh từng bước làm chủ kỹ năng.",
+      "The learning skills development cycle consists of four stages: modelling, practising with support, checking and revising, and transferring the skill to a new task. This cycle helps students gradually take ownership of the skill."
+    ]
+  },
+  {
+    "vn": "Trong giai đoạn Modelling (Làm mẫu), giáo viên cần thực hiện điều gì?",
+    "en": "What should the teacher do during the modelling stage?",
+    "options": [
+      [
+        "Minh họa rõ cách thực hiện kỹ năng và các bước cần thiết để học sinh quan sát.",
+        "Clearly demonstrate how to perform the skill and the necessary steps for students to observe."
+      ],
+      [
+        "Yêu cầu học sinh tự vận dụng kỹ năng vào một nhiệm vụ hoàn toàn mới ngay lập tức.",
+        "Ask students to apply the skill independently to a completely new task immediately."
+      ],
+      [
+        "Chỉ cung cấp đáp án cuối cùng mà không minh họa quá trình thực hiện.",
+        "Provide only the final answer without demonstrating the process."
+      ],
+      [
+        "Yêu cầu học sinh tự đánh giá kỹ năng trước khi được hướng dẫn.",
+        "Ask students to assess their use of the skill before receiving instruction."
+      ]
+    ],
+    "correct": [
+      0
+    ],
+    "feedback": [
+      "Modelling (Làm mẫu) giúp học sinh hiểu rõ kỹ năng cần thực hiện và cách thực hiện kỹ năng đó trước khi các em tự luyện tập. Giáo viên có thể vừa thao tác vừa giải thích từng bước.",
+      "Modelling helps students understand the skill and how to perform it before practising independently. Teachers can demonstrate the process while explaining each step."
+    ]
+  },
+  {
+    "vn": "Những hoạt động nào sau đây phù hợp với việc hỗ trợ học sinh phát triển kỹ năng tự kiểm tra (Self-checking)? Chọn tất cả đáp án đúng.",
+    "en": "Which of the following activities are appropriate for developing students’ self-checking skills? Select all correct answers.",
+    "options": [
+      [
+        "Giáo viên làm mẫu cách đối chiếu kết quả với dữ liệu ban đầu.",
+        "The teacher demonstrates how to check results against the original data."
+      ],
+      [
+        "Học sinh sử dụng bảng kiểm để phát hiện và sửa lỗi.",
+        "Students use a checklist to identify and correct errors."
+      ],
+      [
+        "Giáo viên sửa toàn bộ lỗi trước khi học sinh có cơ hội kiểm tra bài làm.",
+        "The teacher corrects all errors before students have an opportunity to check their work."
+      ],
+      [
+        "Học sinh sử dụng lại quy trình kiểm tra khi thực hiện một nhiệm vụ mới.",
+        "Students reuse the checking process when completing a new task."
+      ]
+    ],
+    "correct": [
+      0,
+      1,
+      3
+    ],
+    "feedback": [
+      "Self-checking (Tự kiểm tra) được phát triển thông qua việc quan sát giáo viên làm mẫu, sử dụng Checklist (Bảng kiểm), tự phát hiện lỗi và vận dụng lại quy trình kiểm tra trong các nhiệm vụ khác nhau.",
+      "Self-checking is developed through observing teacher modelling, using checklists, independently identifying errors and reusing the checking process in different tasks."
+    ],
+    "multi": true
+  },
+  {
+    "vn": "Sau khi học sinh đã quen với quy trình tự kiểm tra, giáo viên nên điều chỉnh mức độ hỗ trợ như thế nào?",
+    "en": "Once students become familiar with a self-checking routine, how should the teacher adjust the level of support?",
+    "options": [
+      [
+        "Tiếp tục hướng dẫn chi tiết từng bước trong mọi nhiệm vụ.",
+        "Continue providing detailed step-by-step instructions for every task."
+      ],
+      [
+        "Tăng số lượng lời nhắc để đảm bảo học sinh không mắc lỗi.",
+        "Increase the number of reminders to ensure that students do not make mistakes."
+      ],
+      [
+        "Thực hiện việc kiểm tra thay cho học sinh để tiết kiệm thời gian.",
+        "Carry out the checking process for students to save time."
+      ],
+      [
+        "Giảm dần sự hỗ trợ để học sinh có thể tự thực hiện và kiểm tra kết quả.",
+        "Gradually reduce support so students can perform the skill and check their results independently."
+      ]
+    ],
+    "correct": [
+      3
+    ],
+    "feedback": [
+      "Gradual Reduction of Support (Giảm dần sự hỗ trợ) giúp học sinh chuyển từ thực hiện kỹ năng dưới sự hướng dẫn của giáo viên sang sử dụng kỹ năng một cách tự chủ. Mức độ hỗ trợ cần phù hợp với sự tiến bộ của từng học sinh.",
+      "Gradually reducing support helps students move from teacher-guided performance to independent use of a skill. The level of support should reflect each student’s progress."
+    ]
+  },
+  {
+    "vn": "Theo Bentley (2010), vì sao giáo viên các môn học được giảng dạy theo tiếp cận CLIL cần phối hợp trong việc phát triển kỹ năng học tập cho cùng một nhóm học sinh?",
+    "en": "According to Bentley (2010), why should teachers of CLIL subjects collaborate when developing learning skills for the same group of students?",
+    "options": [
+      [
+        "Để sử dụng cùng một nội dung môn học trong tất cả các tiết học.",
+        "To use the same subject content in every lesson."
+      ],
+      [
+        "Để tránh hướng dẫn lặp lại không cần thiết, tạo cơ hội vận dụng kỹ năng và hỗ trợ những học sinh cần củng cố thêm.",
+        "To avoid unnecessary repetition of instruction, provide opportunities for skill transfer and support students who need further consolidation."
+      ],
+      [
+        "Để chỉ một giáo viên chịu trách nhiệm phát triển toàn bộ kỹ năng học tập.",
+        "To make only one teacher responsible for developing all learning skills."
+      ],
+      [
+        "Để tất cả học sinh đạt được cùng một mức độ thành thạo trong cùng một thời điểm.",
+        "To ensure all students reach the same level of proficiency at the same time."
+      ]
+    ],
+    "correct": [
+      1
+    ],
+    "feedback": [
+      "Teacher Collaboration (Sự phối hợp giữa các giáo viên) giúp các môn học sử dụng những công cụ hoặc hướng dẫn nhất quán, tạo điều kiện để học sinh vận dụng kỹ năng đã học. Đồng thời, giáo viên có thể xác định những học sinh cần thêm thời gian luyện tập và củng cố.",
+      "Teacher collaboration helps different subjects use consistent tools or instructions, enabling students to transfer previously learned skills. Teachers can also identify students who need additional practice and consolidation."
+    ]
+  },
+  {
+    "vn": "Những hoạt động nào sau đây phù hợp với việc phát triển khả năng tự chủ trong học tập thông qua Enquiry Approach (Tiếp cận học tập tìm tòi)? Chọn tất cả đáp án đúng.",
+    "en": "Which of the following activities support learner autonomy through an enquiry approach? Select all correct answers.",
+    "options": [
+      [
+        "Học sinh điều tra một hiện tượng khoa học và thu thập thông tin.",
+        "Students investigate a scientific phenomenon and collect information."
+      ],
+      [
+        "Học sinh chép lại toàn bộ quy trình và kết quả có sẵn mà không tự tìm hiểu.",
+        "Students copy an entire procedure and its predetermined results without investigating independently."
+      ],
+      [
+        "Học sinh lựa chọn cách giải quyết một vấn đề thực tế.",
+        "Students choose an approach to solving a real-world problem."
+      ],
+      [
+        "Học sinh xử lý dữ liệu thu thập được để rút ra kết luận.",
+        "Students handle collected data to draw conclusions."
+      ]
+    ],
+    "correct": [
+      0,
+      2,
+      3
+    ],
+    "feedback": [
+      "Enquiry Approach (Tiếp cận học tập tìm tòi) tạo cơ hội để học sinh chủ động điều tra, giải quyết vấn đề và xử lý dữ liệu. Những hoạt động này giúp phát triển khả năng tự chủ trong học tập.",
+      "An enquiry approach provides opportunities for students to investigate, solve problems and handle data actively. These activities help develop learner autonomy."
+    ],
+    "multi": true
+  },
+  {
+    "vn": "Khi một số học sinh đã có thể tự thực hiện kỹ năng học tập, giáo viên có thể giảm sự hỗ trợ đối với những học sinh này, đồng thời tiếp tục hỗ trợ những em cần thêm thời gian luyện tập và củng cố.",
+    "en": "When some students can use a learning skill independently, teachers can reduce support for those students while continuing to support others who need additional practice and consolidation.",
+    "options": [
+      [
+        "Đúng",
+        "True"
+      ],
+      [
+        "Sai",
+        "False"
+      ]
+    ],
+    "correct": [
+      0
+    ],
+    "feedback": [
+      "Giáo viên cần dựa vào Evidence (Minh chứng) từ quá trình thực hiện nhiệm vụ để xác định mức độ làm chủ kỹ năng của từng học sinh. Không phải tất cả học sinh đều cần cùng một mức độ hỗ trợ.",
+      "Teachers should use evidence from students’ task performance to determine how independently each student can use a skill. Not all students require the same level of support."
+    ],
+    "tf": true
+  }
+];
+let index=0,selected=[],locked=false,records=[];
+const app=document.getElementById("app"),letters="ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const bi=(vn,en)=>esc(vn)+(en?'<span class="en" lang="en">'+esc(en)+'</span>':'');
+const isCorrect=(q,a)=>q.correct.length===a.length&&q.correct.every(x=>a.includes(x));
+function button(id,vn,en,cls='',disabled=false){return '<button id="'+id+'" class="btn '+cls+'" '+(disabled?'disabled':'')+'>'+bi(vn,en)+'</button>'}
+function options(q,a,done,review=false){return q.options.map((o,i)=>{let good=done&&q.correct.includes(i),bad=done&&a.includes(i)&&!good,chosen=a.includes(i);return '<label class="option '+(chosen?'selected ':'')+(done?'locked ':'')+(good?'correct':bad?'wrong':'')+'">'+(review?'':'<input type="'+(q.multi?'checkbox':'radio')+'" name="answer" value="'+i+'" '+(chosen?'checked ':'')+(done?'disabled':'')+'>')+'<span class="letter">'+letters[i]+'.</span><span class="opttext">'+bi(...o)+'</span>'+(good?'<span class="status" aria-label="Đáp án đúng / Correct answer">✓</span>':bad?'<span class="status" aria-label="Đáp án sai / Incorrect answer">×</span>':'')+'</label>'}).join('')}
+function feedback(q,a){const good=isCorrect(q,a);return '<div class="feedback '+(good?'':'error')+'" role="status"><strong>'+bi(good?'Chính xác!':'Chưa chính xác.',good?'Correct!':'Incorrect.')+'</strong><p>'+bi(...q.feedback)+'</p></div>'}
+function render(){const q=questions[index];app.innerHTML='<div class="progressrow"><span>Câu '+(index+1)+'/'+questions.length+' · Question '+(index+1)+'/'+questions.length+'</span><span>'+Math.round((index+1)/questions.length*100)+'%</span></div><div class="track"><div class="fill" style="width:'+((index+1)/questions.length*100)+'%"></div></div><div class="type">'+(q.multi?'Chọn nhiều đáp án | Multiple answers':q.tf?'Đúng / Sai | True / False':'Chọn một đáp án | Multiple choice')+'</div><h2 id="question" tabindex="-1">'+bi(q.vn,q.en)+'</h2>'+(q.scenario?'<div class="scenario">'+esc(q.scenario)+'</div>':'')+'<div class="options" role="group" aria-labelledby="question">'+options(q,selected,locked)+'</div>'+(locked?feedback(q,selected):'')+'<div class="actions">'+(locked?button('next',index===questions.length-1?'Xem kết quả':'Câu tiếp theo',index===questions.length-1?'View results':'Next question'):button('check','Kiểm tra đáp án','Check answer','',!selected.length))+'</div>';
+if(!locked){app.querySelectorAll('input').forEach(el=>el.addEventListener('change',()=>{selected=[...app.querySelectorAll('input:checked')].map(e=>Number(e.value));app.querySelectorAll('.option').forEach(l=>l.classList.toggle('selected',l.querySelector('input').checked));document.getElementById('check').disabled=!selected.length}));document.getElementById('check').onclick=()=>{if(!selected.length||locked)return;records[index]=[...selected];locked=true;render();document.getElementById('next').focus()}}else document.getElementById('next').onclick=()=>{if(index===questions.length-1){results();return}index++;selected=[];locked=false;render();document.getElementById('question').focus();window.scrollTo(0,0)}
+}
+function retry(){index=0;selected=[];locked=false;records=[];render();window.scrollTo(0,0)}
+function results(){let score=questions.reduce((n,q,i)=>n+Number(isCorrect(q,records[i]||[])),0),pct=Math.round(100*score/questions.length);app.innerHTML='<div class="result"><h2>'+bi('Kết quả bài kiểm tra','Quiz results')+'</h2><div class="circle" style="--p:'+pct+'"><div class="circlein">'+pct+'%</div></div><div class="stats"><div class="stat"><strong>'+score+'</strong>'+bi('Số câu đúng','Correct answers')+'</div><div class="stat"><strong>'+(questions.length-score)+'</strong>'+bi('Số câu sai','Incorrect answers')+'</div><div class="stat"><strong>'+score+'/'+questions.length+'</strong>'+bi('Điểm số','Score')+'</div></div><div class="actions">'+button('review','Xem lại đáp án','Review answers','secondary')+button('retry','Làm lại bài','Retry quiz')+'</div></div>';document.getElementById('retry').onclick=retry;document.getElementById('review').onclick=review;window.scrollTo(0,0)}
+function review(){app.innerHTML='<h2>'+bi('Xem lại đáp án','Review answers')+'</h2>'+questions.map((q,i)=>'<article class="review"><div class="type">Câu '+(i+1)+' · Question '+(i+1)+'</div><h3>'+bi(q.vn,q.en)+'</h3>'+(q.scenario?'<div class="scenario">'+esc(q.scenario)+'</div>':'')+'<div class="answerline"><strong>'+bi('Đáp án đã chọn: '+records[i].map(x=>letters[x]).join(', '),'Your answer: '+records[i].map(x=>letters[x]).join(', '))+'</strong></div><div class="answerline">'+bi('Đáp án đúng: '+q.correct.map(x=>letters[x]).join(', '),'Correct answer: '+q.correct.map(x=>letters[x]).join(', '))+'</div>'+options(q,records[i],true,true)+feedback(q,records[i])+'</article>').join('')+'<div class="actions">'+button('back','Kết quả','Results','secondary')+button('retry','Làm lại bài','Retry quiz')+'</div>';document.getElementById('back').onclick=results;document.getElementById('retry').onclick=retry;window.scrollTo(0,0)}
+render();
+</script></body></html>
