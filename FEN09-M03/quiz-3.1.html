@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>FEN09 | Quiz 3.1</title>
+<style>
+:root{color-scheme:light;--navy:#192d53;--gold:#c6b68c;--bg:#f1f3f8;--line:#d7dee9;--green:#eaf5ee;--red:#fdecec;--ink:#000}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);font:16px/1.5 Arial,"Be Vietnam Pro",sans-serif;color:var(--ink)}button,input{font:inherit}button{cursor:pointer}button:disabled{cursor:default}button:focus-visible,input:focus-visible{outline:3px solid #947b43;outline-offset:3px}
+main{max-width:960px;margin:auto;padding:22px 18px 28px}.shell{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:0 6px 22px #192d530c}
+header{background:var(--navy);color:white;padding:26px 30px 22px;border-bottom:4px solid var(--gold)}.course{font-size:12px;letter-spacing:1px;color:#e1d4b1;font-weight:700}h1{font-size:clamp(21px,3vw,29px);line-height:1.3;margin:6px 0 3px}header .en{color:#fff;font-size:16px}.body{padding:26px 30px}.progressrow{display:flex;justify-content:space-between;gap:10px;color:var(--navy);font-weight:700;font-size:14px}.track{background:#e3e8f0;height:6px;border-radius:10px;overflow:hidden;margin:8px 0 24px}.fill{height:100%;background:var(--navy);transition:width .18s}.en{display:block;font-style:italic;font-weight:400;margin-top:3px}h2{font-size:21px;line-height:1.45;margin:0 0 16px}.type{font-size:13px;color:#53617b;margin-bottom:7px}.scenario{background:var(--bg);padding:13px;text-align:center;font-size:25px;font-weight:bold;border-radius:6px;margin:12px 0 18px}.options{display:grid;gap:10px}.option{display:flex;align-items:flex-start;gap:12px;border:1px solid var(--line);border-radius:7px;padding:12px 14px;background:#fff;color:#000;cursor:pointer;transition:background .12s;border-width:2px}.option *{color:#000!important;opacity:1!important}.option:hover:not(.locked){border-color:#8b9ab5}.option.selected{border-color:var(--navy);background:#eef2fa}.option.correct{border-color:#39805b;background:var(--green)}.option.wrong{border-color:#b74747;background:var(--red)}.option.locked{cursor:default}.option input{accent-color:var(--navy);margin:5px 0 0;width:17px;height:17px;flex-shrink:0}.letter{font-weight:700;margin-top:1px;min-width:18px}.opttext{flex:1;min-width:0;overflow-wrap:anywhere}.opttext .en{font-size:15px}.status{align-self:center;font-weight:700;font-size:17px}.actions{display:flex;justify-content:flex-end;gap:10px;flex-wrap:wrap;margin-top:20px}.btn{background:var(--navy);color:white;border:1px solid var(--navy);padding:11px 20px;border-radius:6px;font-weight:700;text-align:center;line-height:1.3}.btn .en{font-weight:400;font-size:13px}.btn:disabled{opacity:.45}.btn.secondary{background:white;color:var(--navy)}.feedback{padding:15px 17px;border-radius:7px;margin-top:18px;background:var(--green);border-left:4px solid #39805b}.feedback.error{background:var(--red);border-color:#b74747}.feedback p{margin:8px 0 0}.feedback .en{font-size:15px}.result{text-align:center}.circle{width:132px;height:132px;border-radius:50%;display:grid;place-items:center;margin:15px auto;background:conic-gradient(var(--navy) calc(var(--p)*1%),#e3e8f0 0)}.circlein{width:112px;height:112px;border-radius:50%;background:white;display:grid;place-content:center;font-size:30px;color:var(--navy);font-weight:700}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:20px 0}.stat{background:var(--bg);padding:14px 8px;border-radius:7px}.stat strong{font-size:25px;display:block;color:var(--navy)}.stat .en{font-size:13px}.review{border:1px solid var(--line);border-radius:7px;margin:14px 0;padding:15px}.review h3{font-size:16px;margin:5px 0 10px}.review .option{margin-top:7px;cursor:default}.review .feedback{margin-top:10px}.review .answerline{font-size:14px;margin:7px 0}.small{font-size:13px;color:#53617b}.result .actions{justify-content:center}
+@media(max-width:560px){main{padding:8px 6px}header{padding:20px 17px}.body{padding:18px 13px}h2{font-size:18px}.option{padding:10px;gap:8px}.opttext .en{font-size:14px}.stats{grid-template-columns:1fr}.actions .btn{flex:1}.progressrow{font-size:13px}}
+</style></head><body><main><div class="shell"><header><div class="course">FEN09 · MODULE 03</div><h1>Quiz 3.1 – Nhận diện chức năng giao tiếp</h1><span class="en" lang="en">Identify Communicative Functions</span></header><section class="body" id="app" aria-live="polite"></section></div></main>
+<script>
+const questions=[
+  {
+    "vn": "Trong lớp học CLIL, học sinh sử dụng bốn kỹ năng ngôn ngữ nghe, nói, đọc và viết nhằm mục đích gì?",
+    "en": "In a CLIL classroom, why do students use the four language skills of listening, speaking, reading and writing?",
+    "options": [
+      [
+        "Chỉ để phát triển khả năng giao tiếp trong đời sống hằng ngày.",
+        "Only to develop everyday communication skills."
+      ],
+      [
+        "Để diễn đạt và hiểu dữ kiện, dữ liệu, ý tưởng và phản hồi liên quan đến nội dung môn học.",
+        "To express and interpret facts, data, ideas and feedback related to subject content."
+      ],
+      [
+        "Để ghi nhớ tất cả các thuật ngữ chuyên môn.",
+        "To memorise all subject-specific terms."
+      ],
+      [
+        "Để thay thế các hoạt động học tập môn học bằng hoạt động luyện ngoại ngữ.",
+        "To replace subject learning activities with language practice."
+      ]
+    ],
+    "correct": [
+      1
+    ],
+    "feedback": [
+      "Trong CLIL, bốn kỹ năng ngôn ngữ giúp học sinh tiếp nhận, diễn đạt và trao đổi kiến thức môn học, đồng thời hỗ trợ quá trình hợp tác học tập.",
+      "In CLIL, the four language skills help students understand, express and exchange subject knowledge while supporting collaborative learning."
+    ]
+  },
+  {
+    "vn": "Để phát triển Oracy (Khả năng giao tiếp bằng lời) của học sinh trong lớp học CLIL, giáo viên cần thực hiện những việc nào? Chọn hai đáp án.",
+    "en": "To develop students’ oracy in a CLIL classroom, what should teachers do? Select two answers.",
+    "options": [
+      [
+        "Hướng dẫn học sinh cách sử dụng các chức năng giao tiếp trong môn học.",
+        "Show students how to use communicative functions in a subject."
+      ],
+      [
+        "Yêu cầu học sinh ghi nhớ các đoạn hội thoại mà không cần vận dụng.",
+        "Ask students to memorise dialogues without applying them."
+      ],
+      [
+        "Tạo tình huống để học sinh có lý do giao tiếp với người nghe hoặc người đọc cụ thể.",
+        "Create situations that give students a reason to communicate with a specific listener or reader."
+      ],
+      [
+        "Hạn chế các hoạt động trao đổi giữa học sinh.",
+        "Limit interaction between students."
+      ]
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "feedback": [
+      "Để phát triển khả năng giao tiếp bằng lời, học sinh cần được hướng dẫn cách sử dụng ngôn ngữ và có cơ hội sử dụng ngôn ngữ đó trong các tình huống giao tiếp có ý nghĩa.",
+      "To develop oracy, students need guidance on how to use language and opportunities to apply it in meaningful communicative situations."
+    ],
+    "multi": true
+  },
+  {
+    "vn": "Communicative Functions (Chức năng giao tiếp) trong CLIL được hiểu là gì?",
+    "en": "What are communicative functions in CLIL?",
+    "options": [
+      [
+        "Các quy tắc phát âm tiếng Anh.",
+        "English pronunciation rules."
+      ],
+      [
+        "Các nhóm từ vựng chuyên ngành.",
+        "Groups of subject-specific vocabulary."
+      ],
+      [
+        "Những mục đích mà học sinh sử dụng ngôn ngữ nói hoặc viết để thực hiện.",
+        "The purposes for which students use spoken or written language."
+      ],
+      [
+        "Các hình thức kiểm tra năng lực ngoại ngữ.",
+        "Methods of assessing foreign language proficiency."
+      ]
+    ],
+    "correct": [
+      2
+    ],
+    "feedback": [
+      "Communicative Functions (Chức năng giao tiếp) đề cập đến mục đích sử dụng ngôn ngữ, chẳng hạn như nêu ví dụ, mô tả quy trình, định nghĩa hoặc đưa ra dự đoán.",
+      "Communicative functions refer to the purposes of language use, such as giving examples, describing processes, defining and predicting."
+    ]
+  },
+  {
+    "vn": "Những cặp chức năng giao tiếp và mẫu câu nào sau đây được kết nối chính xác? Chọn tất cả đáp án đúng.",
+    "en": "Which of the following communicative functions are correctly matched with their sentence frames? Select all correct answers.",
+    "options": [
+      [
+        "Giving Examples (Nêu ví dụ) – “For example, …”"
+      ],
+      [
+        "Describing a Process (Mô tả quy trình) – “First … Then … Finally …”"
+      ],
+      [
+        "Expressing Conditions (Nêu điều kiện) – “If …, then …”"
+      ],
+      [
+        "Defining (Định nghĩa) – “I agree.”"
+      ]
+    ],
+    "correct": [
+      0,
+      1,
+      2
+    ],
+    "feedback": [
+      "Mỗi chức năng giao tiếp có những mẫu câu phù hợp để giúp học sinh thực hiện mục đích giao tiếp cụ thể. Mẫu câu “I agree” thể hiện sự đồng tình, không phải chức năng định nghĩa.",
+      "Each communicative function has appropriate sentence frames that help students achieve a specific communicative purpose. “I agree” expresses agreement rather than defining."
+    ],
+    "multi": true
+  },
+  {
+    "vn": "Trong bài Địa lý, học sinh quan sát biểu đồ dân số và đưa ra nhận xét: “Dân số đang tăng lên.” Câu nói này thể hiện rõ nhất chức năng giao tiếp nào?",
+    "en": "In a geography lesson, a student examines a population chart and makes the following observation: “The population is increasing.” Which communicative function does this statement most clearly illustrate?",
+    "options": [
+      [
+        "Giving Examples (Nêu ví dụ)."
+      ],
+      [
+        "Expressing Conditions (Nêu điều kiện)."
+      ],
+      [
+        "Talking about Purpose (Nói về mục đích)."
+      ],
+      [
+        "Describing Trends in the Present (Mô tả xu hướng hiện tại)."
+      ]
+    ],
+    "correct": [
+      3
+    ],
+    "feedback": [
+      "Describing Trends in the Present (Mô tả xu hướng hiện tại) giúp học sinh diễn đạt những thay đổi đang diễn ra, chẳng hạn như sự tăng hoặc giảm của dân số, nhiệt độ hay lượng mưa.",
+      "Describing trends in the present helps students communicate ongoing changes, such as increases or decreases in population, temperature or rainfall."
+    ]
+  },
+  {
+    "vn": "Trong bài Sinh học, học sinh sử dụng hai câu sau: 1. Chúng ta sử dụng kính hiển vi để quan sát tế bào. 2. Tế bào là đơn vị cấu tạo và chức năng cơ bản của cơ thể sống. Hai câu trên lần lượt thể hiện những chức năng giao tiếp nào?",
+    "en": "In a biology lesson, a student uses the following two sentences: 1. We use a microscope to observe cells. 2. A cell is the basic structural and functional unit of a living organism. Which communicative functions do these two sentences illustrate, respectively?",
+    "options": [
+      [
+        "Talking about Purpose (Nói về mục đích) và Defining (Định nghĩa)."
+      ],
+      [
+        "Giving Examples (Nêu ví dụ) và Predicting (Dự đoán)."
+      ],
+      [
+        "Defining (Định nghĩa) và Describing a Process (Mô tả quy trình)."
+      ],
+      [
+        "Expressing Conditions (Nêu điều kiện) và Clarifying (Làm rõ)."
+      ]
+    ],
+    "correct": [
+      0
+    ],
+    "feedback": [
+      "Câu thứ nhất giải thích mục đích sử dụng kính hiển vi. Câu thứ hai đưa ra định nghĩa của một khái niệm khoa học.",
+      "The first sentence explains the purpose of using a microscope. The second provides a definition of a scientific concept."
+    ]
+  },
+  {
+    "vn": "Những cặp chức năng giao tiếp và mẫu câu nào sau đây được kết nối chính xác? Chọn tất cả đáp án đúng.",
+    "en": "Which of the following communicative functions are correctly matched with their sentence frames? Select all correct answers.",
+    "options": [
+      [
+        "Disagreeing (Phản đối) – “I don’t agree, because …”"
+      ],
+      [
+        "Clarifying (Làm rõ) – “Do you mean …?”"
+      ],
+      [
+        "Predicting (Dự đoán) – “The table shows …”"
+      ],
+      [
+        "Interpreting Data (Diễn giải dữ liệu) – “The table shows …”"
+      ]
+    ],
+    "correct": [
+      0,
+      1,
+      3
+    ],
+    "feedback": [
+      "Học sinh cần nhiều chức năng giao tiếp để tham gia trao đổi về kiến thức môn học. Mẫu câu “The table shows …” giúp diễn giải dữ liệu, trong khi mẫu câu “I think … will …” có thể được sử dụng để đưa ra dự đoán.",
+      "Students need a range of communicative functions to discuss subject knowledge. “The table shows …” supports data interpretation, while “I think … will …” can be used to make predictions."
+    ],
+    "multi": true
+  },
+  {
+    "vn": "Trong bài Toán, hai học sinh thực hiện cuộc trao đổi sau: Học sinh A: “Tổng là chín.” Học sinh B: “Làm sao bạn biết?” Mục đích giao tiếp chính của học sinh B là gì?",
+    "en": "In a maths lesson, two students have the following exchange: Student A: “The sum is nine.” Student B: “How do you know?” What is the main communicative purpose of Student B?",
+    "options": [
+      [
+        "Báo cáo kết quả phép tính.",
+        "Reporting the result of the calculation."
+      ],
+      [
+        "Đưa ra một dự đoán mới.",
+        "Making a new prediction."
+      ],
+      [
+        "Yêu cầu bạn đưa ra căn cứ hoặc giải thích câu trả lời.",
+        "Asking the partner to provide evidence or explain the answer."
+      ],
+      [
+        "Định nghĩa một thuật ngữ Toán học.",
+        "Defining a mathematical term."
+      ]
+    ],
+    "correct": [
+      2
+    ],
+    "feedback": [
+      "Câu hỏi “How do you know?” tạo cơ hội để học sinh giải thích cách tìm ra kết quả và đưa ra căn cứ cho câu trả lời của mình.",
+      "The question “How do you know?” gives students an opportunity to explain how they reached the result and provide evidence for their answer."
+    ]
+  },
+  {
+    "vn": "Khi thiết kế một nhiệm vụ học tập CLIL, giáo viên nên lựa chọn chức năng giao tiếp phù hợp với mục đích của nhiệm vụ và hướng dẫn học sinh sử dụng mẫu câu tương ứng.",
+    "en": "When designing a CLIL learning task, teachers should select a communicative function that matches the purpose of the task and teach students an appropriate sentence frame.",
+    "options": [
+      [
+        "Đúng",
+        "True"
+      ],
+      [
+        "Sai",
+        "False"
+      ]
+    ],
+    "correct": [
+      0
+    ],
+    "feedback": [
+      "Việc lựa chọn chức năng giao tiếp và mẫu câu phù hợp giúp học sinh tập trung vào mục đích sử dụng ngôn ngữ cần thiết để hoàn thành nhiệm vụ môn học.",
+      "Selecting an appropriate communicative function and sentence frame helps students focus on the language purpose needed to complete the subject task."
+    ],
+    "tf": true
+  }
+];
+let index=0,selected=[],locked=false,records=[];
+const app=document.getElementById("app"),letters="ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const bi=(vn,en)=>esc(vn)+(en?'<span class="en" lang="en">'+esc(en)+'</span>':'');
+const isCorrect=(q,a)=>q.correct.length===a.length&&q.correct.every(x=>a.includes(x));
+function button(id,vn,en,cls='',disabled=false){return '<button id="'+id+'" class="btn '+cls+'" '+(disabled?'disabled':'')+'>'+bi(vn,en)+'</button>'}
+function options(q,a,done,review=false){return q.options.map((o,i)=>{let good=done&&q.correct.includes(i),bad=done&&a.includes(i)&&!good,chosen=a.includes(i);return '<label class="option '+(chosen?'selected ':'')+(done?'locked ':'')+(good?'correct':bad?'wrong':'')+'">'+(review?'':'<input type="'+(q.multi?'checkbox':'radio')+'" name="answer" value="'+i+'" '+(chosen?'checked ':'')+(done?'disabled':'')+'>')+'<span class="letter">'+letters[i]+'.</span><span class="opttext">'+bi(...o)+'</span>'+(good?'<span class="status" aria-label="Đáp án đúng / Correct answer">✓</span>':bad?'<span class="status" aria-label="Đáp án sai / Incorrect answer">×</span>':'')+'</label>'}).join('')}
+function feedback(q,a){const good=isCorrect(q,a);return '<div class="feedback '+(good?'':'error')+'" role="status"><strong>'+bi(good?'Chính xác!':'Chưa chính xác.',good?'Correct!':'Incorrect.')+'</strong><p>'+bi(...q.feedback)+'</p></div>'}
+function render(){const q=questions[index];app.innerHTML='<div class="progressrow"><span>Câu '+(index+1)+'/'+questions.length+' · Question '+(index+1)+'/'+questions.length+'</span><span>'+Math.round((index+1)/questions.length*100)+'%</span></div><div class="track"><div class="fill" style="width:'+((index+1)/questions.length*100)+'%"></div></div><div class="type">'+(q.multi?'Chọn nhiều đáp án | Multiple answers':q.tf?'Đúng / Sai | True / False':'Chọn một đáp án | Multiple choice')+'</div><h2 id="question" tabindex="-1">'+bi(q.vn,q.en)+'</h2>'+(q.scenario?'<div class="scenario">'+esc(q.scenario)+'</div>':'')+'<div class="options" role="group" aria-labelledby="question">'+options(q,selected,locked)+'</div>'+(locked?feedback(q,selected):'')+'<div class="actions">'+(locked?button('next',index===questions.length-1?'Xem kết quả':'Câu tiếp theo',index===questions.length-1?'View results':'Next question'):button('check','Kiểm tra đáp án','Check answer','',!selected.length))+'</div>';
+if(!locked){app.querySelectorAll('input').forEach(el=>el.addEventListener('change',()=>{selected=[...app.querySelectorAll('input:checked')].map(e=>Number(e.value));app.querySelectorAll('.option').forEach(l=>l.classList.toggle('selected',l.querySelector('input').checked));document.getElementById('check').disabled=!selected.length}));document.getElementById('check').onclick=()=>{if(!selected.length||locked)return;records[index]=[...selected];locked=true;render();document.getElementById('next').focus()}}else document.getElementById('next').onclick=()=>{if(index===questions.length-1){results();return}index++;selected=[];locked=false;render();document.getElementById('question').focus();window.scrollTo(0,0)}
+}
+function retry(){index=0;selected=[];locked=false;records=[];render();window.scrollTo(0,0)}
+function results(){let score=questions.reduce((n,q,i)=>n+Number(isCorrect(q,records[i]||[])),0),pct=Math.round(100*score/questions.length);app.innerHTML='<div class="result"><h2>'+bi('Kết quả bài kiểm tra','Quiz results')+'</h2><div class="circle" style="--p:'+pct+'"><div class="circlein">'+pct+'%</div></div><div class="stats"><div class="stat"><strong>'+score+'</strong>'+bi('Số câu đúng','Correct answers')+'</div><div class="stat"><strong>'+(questions.length-score)+'</strong>'+bi('Số câu sai','Incorrect answers')+'</div><div class="stat"><strong>'+score+'/'+questions.length+'</strong>'+bi('Điểm số','Score')+'</div></div><div class="actions">'+button('review','Xem lại đáp án','Review answers','secondary')+button('retry','Làm lại bài','Retry quiz')+'</div></div>';document.getElementById('retry').onclick=retry;document.getElementById('review').onclick=review;window.scrollTo(0,0)}
+function review(){app.innerHTML='<h2>'+bi('Xem lại đáp án','Review answers')+'</h2>'+questions.map((q,i)=>'<article class="review"><div class="type">Câu '+(i+1)+' · Question '+(i+1)+'</div><h3>'+bi(q.vn,q.en)+'</h3>'+(q.scenario?'<div class="scenario">'+esc(q.scenario)+'</div>':'')+'<div class="answerline"><strong>'+bi('Đáp án đã chọn: '+records[i].map(x=>letters[x]).join(', '),'Your answer: '+records[i].map(x=>letters[x]).join(', '))+'</strong></div><div class="answerline">'+bi('Đáp án đúng: '+q.correct.map(x=>letters[x]).join(', '),'Correct answer: '+q.correct.map(x=>letters[x]).join(', '))+'</div>'+options(q,records[i],true,true)+feedback(q,records[i])+'</article>').join('')+'<div class="actions">'+button('back','Kết quả','Results','secondary')+button('retry','Làm lại bài','Retry quiz')+'</div>';document.getElementById('back').onclick=results;document.getElementById('retry').onclick=retry;window.scrollTo(0,0)}
+render();
+</script></body></html>
